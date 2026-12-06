@@ -1,177 +1,145 @@
 <!DOCTYPE html>
-<html lang="am" data-theme="dark">
+<html lang="am" data-theme="light">
 <head>
-  <script src="/js/offline_api_bridge.js"></script>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
-  <title>ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ • WKU Gibi Gubae 2026 Ecosystem</title>
-  
-  <!-- Fonts -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Ethiopic:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@500;700;800&display=swap" rel="stylesheet">
-  
-  <!-- CSS -->
-  <link rel="stylesheet" href="/css/app.css">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ — v3.0</title>
+  <link rel="stylesheet" href="/css/v3.css">
 </head>
 <body>
-  <!-- Centered 480px Android Mobile App Shell -->
-  <div class="app-container">
-    
-    <!-- 56px Top App Bar -->
-    <header class="top-app-bar">
-      <div class="brand-group">
-        <span class="brand-cross svg-icon">
-          <svg viewBox="0 0 24 24"><path d="M11 2h2v4h4v2h-4v3h5v2h-5v7h3v2H8v-2h3v-7H6v-2h5v-3H7V6h4V2z"/></svg>
-        </span>
-        <div>
-          <div class="brand-title" id="ui-app-title" data-i18n="appTitle">ወልቂጤ ግቢ ጉባኤ</div>
-          <div class="brand-subtitle" id="ui-app-sub" data-i18n="appSub">የ2026 ዲጂታል ሥነ-ምኅዳር</div>
+  <header class="topbar">
+    <div class="brand">
+      <div class="brand-crest">☧</div>
+      <div class="brand-text">
+        <div class="brand-title">ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ</div>
+        <div class="brand-sub">WKU GIBI GUBAE • SUPER-APP v3.0</div>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="icon-btn" id="btn-font-dn" title="ፊደል ቀንስ">A-</button>
+      <button class="icon-btn" id="btn-font-up" title="ፊደል ጨምር">A+</button>
+      <button class="icon-btn" id="btn-theme" title="ገጽታ ቀይር">🌙</button>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <!-- TAB 1: DAILY -->
+    <section id="view-daily" class="tab-view active">
+      <div class="hero-card">
+        <div class="hero-kicker">☧ የዛሬው የኢትዮጵያ ቀን</div>
+        <h1 class="hero-date" id="daily-date-label">በመጫን ላይ...</h1>
+        <p class="hero-sub" id="daily-year-sub"></p>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">📅 ቀን ቀይር (ስንክሳርና ግጻዌ)</h2>
+          <span class="badge">366 ቀናት</span>
+        </div>
+        <div class="row">
+          <select class="select" id="daily-month-sel" style="flex:1"></select>
+          <select class="select" id="daily-day-sel" style="width:90px"></select>
         </div>
       </div>
 
-      <div class="top-bar-actions">
-        <!-- 3-Language Toggle Pill -->
-        <div class="lang-switcher-pill">
-          <button class="lang-btn active" data-lang="am">አማ</button>
-          <button class="lang-btn" data-lang="or">ORO</button>
-          <button class="lang-btn" data-lang="en">ENG</button>
-        </div>
-
-        <!-- 3-Theme Switcher Button -->
-        <button class="icon-btn-action" id="btn-theme-toggle" title="Theme">
-          <span class="svg-icon stroke">
-            <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="5"/><line x1="12" y1="1" x2="12" y2="3"/><line x1="12" y1="21" x2="12" y2="23"/><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/><line x1="1" y1="12" x2="3" y2="12"/><line x1="21" y1="12" x2="23" y2="12"/></svg>
-          </span>
-        </button>
-
-        <!-- Leadership Portals PIN Key -->
-        <button class="icon-btn-action" id="btn-portals-gate" title="Leadership Portals" style="color:var(--gold);">
-          <span class="svg-icon stroke">
-            <svg viewBox="0 0 24 24"><rect x="3" y="11" width="18" height="11" rx="2" ry="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-          </span>
-        </button>
+      <div class="card">
+        <div class="card-head"><h2 class="card-title">📖 የዕለቱ ስንክሳር</h2><span class="badge">Offline</span></div>
+        <div id="daily-synaxarium"></div>
       </div>
-    </header>
-  <div class="wku-v2-ribbon">
-    <a class="wku-v2-pill" href="./offline_reader.html">📖 81 መጽሐፍ ቅዱስ • 165 ዓምደ ሃይማኖት • 285 ጥያቄና መልስ • 15 መጻሕፍት</a>
-    <a class="wku-v2-pill hub" href="https://wku-beteseb-hub.wkugbigubae.workers.dev" target="_blank" rel="noopener">🏠 WKU ቤተሰብ Hub</a>
+
+      <div class="card">
+        <div class="card-head"><h2 class="card-title">📜 የዕለቱ ግጻዌ</h2><span class="badge">13 ወራት</span></div>
+        <div id="daily-gitsawe"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head">
+          <h2 class="card-title">🌿 ዕለታዊ መንፈሳዊ ክትትል</h2>
+          <span class="badge" id="habits-pct">0/5</span>
+        </div>
+        <div class="prog-track" style="margin-bottom:10px"><div class="prog-fill" id="habits-bar" style="width:0%"></div></div>
+        <div id="habits-list"></div>
+      </div>
+
+      <div class="card">
+        <div class="card-head"><h2 class="card-title">🧮 ባሕረ ሐሳብ (በዓላትና አጽዋማት)</h2><span class="badge">ትክክለኛ ቀመር</span></div>
+        <div class="row">
+          <input class="input" id="bh-year-input" type="number" placeholder="ዓመተ ምሕረት (ለምሳሌ 2019)" style="flex:1">
+          <button class="btn btn-primary" id="bh-calc-btn">አስላ</button>
+        </div>
+        <div id="bh-output"></div>
+      </div>
+    </section>
+
+    <!-- TAB 2: BIBLE STUDY ENGINE -->
+    <section id="view-bible" class="tab-view">
+      <div class="subtabs">
+        <button class="pill-btn active" data-bsub="read">📖 ንባብና ጥናት</button>
+        <button class="pill-btn" data-bsub="tracks">🧭 የጥናት ጉዞዎች</button>
+        <button class="pill-btn" data-bsub="search">🔍 ሙሉ ፍለጋ</button>
+        <button class="pill-btn" data-bsub="notes">📝 ማስታወሻዎቼ</button>
+      </div>
+      <div id="bible-body"></div>
+    </section>
+
+    <!-- TAB 3: LIBRARY & PRAYERS -->
+    <section id="view-library" class="tab-view">
+      <div class="subtabs">
+        <button class="pill-btn active" data-lsub="et_books">🇪🇹 የኢትዮጵያ መጻሕፍት</button>
+        <button class="pill-btn" data-lsub="prayers">🙏 የጸሎት ቤት</button>
+        <button class="pill-btn" data-lsub="amde">📚 ዓምደ ሃይማኖት</button>
+        <button class="pill-btn" data-lsub="qna">🛡️ ጋሻና ሰይፍ</button>
+        <button class="pill-btn" data-lsub="shenouda">📕 አቡነ ሺኖዳ</button>
+      </div>
+      <div id="library-body"></div>
+    </section>
+
+    <!-- TAB 4: ORTHO-PSYCHOLOGY & CAMPUS -->
+    <section id="view-soul" class="tab-view">
+      <div class="subtabs">
+        <button class="pill-btn active" data-ssub="aid">💚 የነፍስ እርዳታ</button>
+        <button class="pill-btn" data-ssub="lessons">🧠 ኦርቶ-ሳይኮሎጂ</button>
+        <button class="pill-btn" data-ssub="campus">🎓 WKU ካምፓስ</button>
+        <button class="pill-btn" data-ssub="bot">🤖 Offline ቦት</button>
+      </div>
+      <div id="soul-body"></div>
+    </section>
+
+    <!-- TAB 5: FELLOWSHIP & HUB -->
+    <section id="view-hub" class="tab-view">
+      <div id="hub-body"></div>
+    </section>
+  </main>
+
+  <!-- Fullscreen Clean Reader Overlay -->
+  <div class="overlay" id="reader-overlay">
+    <div class="overlay-head">
+      <button class="btn btn-sm" id="reader-close">◀ ተመለስ</button>
+      <div style="flex:1;min-width:0">
+        <div id="reader-title" style="font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></div>
+        <div id="reader-sub" style="font-size:11px;color:var(--gold)"></div>
+      </div>
+    </div>
+    <div class="overlay-body" id="reader-body"></div>
   </div>
 
-    <!-- Main Content Container with 5 Pillar Panels -->
-    <main class="view-container">
-      <!-- Tab 1: 5+2 Daily Study & Prayer Studio (Pillar 1) -->
-      <section id="view-study" class="view-panel active"></section>
+  <!-- Bottom Study Sheet -->
+  <div class="sheet-backdrop" id="sheet-backdrop">
+    <div class="sheet" id="sheet-content"></div>
+  </div>
 
-      <!-- Tab 2: Academic Excellence, ECTS & GPA (Pillar 2) -->
-      <section id="view-academic" class="view-panel"></section>
-
-      <!-- Tab 3: 10-Member Spiritual Family Engine (Pillar 3) -->
-      <section id="view-family" class="view-panel"></section>
-
-      <!-- Tab 4: Economic Empowerment, Skills & Life (Pillars 4 & 6) -->
-      <section id="view-skills" class="view-panel"></section>
-
-      <!-- Tab 5: Orthodox Digital Library & Restoration (Pillar 5) -->
-      <section id="view-library" class="view-panel"></section>
-
-      <!-- Portal View: 5 Leadership Portals (Pillar 7) -->
-      <section id="view-portals" class="view-panel"></section>
-    </main>
-
-    <!-- 64px 5-Tab Android Bottom Navigation Bar -->
-    <nav class="bottom-nav-bar">
-      <!-- Tab 1: Study -->
-      <button class="nav-tab-item active" data-tab="study">
-        <span class="svg-icon stroke">
-          <svg viewBox="0 0 24 24"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-        </span>
-        <span class="nav-tab-label" data-i18n="tabStudy">ማዕድ</span>
-      </button>
-
-      <!-- Tab 2: Academic -->
-      <button class="nav-tab-item" data-tab="academic">
-        <span class="svg-icon stroke">
-          <svg viewBox="0 0 24 24"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
-        </span>
-        <span class="nav-tab-label" data-i18n="tabAcademic">አካዳሚክ</span>
-      </button>
-
-      <!-- Tab 3: Family -->
-      <button class="nav-tab-item" data-tab="family">
-        <span class="svg-icon stroke">
-          <svg viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-        </span>
-        <span class="nav-tab-label" data-i18n="tabFamily">ቤተሰብ</span>
-      </button>
-
-      <!-- Tab 4: Skills & Life -->
-      <button class="nav-tab-item" data-tab="skills">
-        <span class="svg-icon stroke">
-          <svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2" ry="2"/><rect x="9" y="9" width="6" height="6"/><line x1="9" y1="1" x2="9" y2="4"/><line x1="15" y1="1" x2="15" y2="4"/><line x1="9" y1="20" x2="9" y2="23"/><line x1="15" y1="20" x2="15" y2="23"/><line x1="20" y1="9" x2="23" y2="9"/><line x1="20" y1="14" x2="23" y2="14"/><line x1="1" y1="9" x2="4" y2="9"/><line x1="1" y1="14" x2="4" y2="14"/></svg>
-        </span>
-        <span class="nav-tab-label" data-i18n="tabSkills">ክህሎት</span>
-      </button>
-
-      <!-- Tab 5: Library -->
-      <button class="nav-tab-item" data-tab="library">
-        <span class="svg-icon stroke">
-          <svg viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </span>
-        <span class="nav-tab-label" data-i18n="tabLibrary">መጻሕፍት</span>
-      </button>
+  <!-- Floating Bottom Nav -->
+  <div class="bottom-nav-wrap">
+    <nav class="bottom-nav">
+      <button class="nav-btn active" data-tab="daily"><span class="nav-ic">☀️</span><span class="nav-lb">ዕለታዊ</span></button>
+      <button class="nav-btn" data-tab="bible"><span class="nav-ic">📖</span><span class="nav-lb">መጽሐፍ ቅዱስ</span></button>
+      <button class="nav-btn" data-tab="library"><span class="nav-ic">📚</span><span class="nav-lb">መጻሕፍት</span></button>
+      <button class="nav-btn" data-tab="soul"><span class="nav-ic">💚</span><span class="nav-lb">ሥነ-ልቦና</span></button>
+      <button class="nav-btn" data-tab="hub"><span class="nav-ic">⛪</span><span class="nav-lb">ኅብረት</span></button>
     </nav>
   </div>
 
-  <!-- Main ES6 Modular Bootstrap -->
-  <script type="module">
-    import { switchTab, toggleTheme, setLanguage } from '/js/core_router_audio.js';
-    import { initPillar1View } from '/js/view_pillar1_study.js';
-    import { initPillar2View } from '/js/view_pillar2_academic.js';
-    import { initPillar3View } from '/js/view_pillar3_family.js';
-    import { initPillar4_6View } from '/js/view_pillar4_6_life_skills.js';
-    import { initPillar5View } from '/js/view_pillar5_library.js';
-    import { initPillar7Portals } from '/js/view_pillar7_portals.js';
-
-    document.addEventListener('DOMContentLoaded', async () => {
-      // Initialize saved theme & language
-      const savedTheme = localStorage.getItem('wku_theme') || 'dark';
-      document.documentElement.setAttribute('data-theme', savedTheme);
-      const savedLang = localStorage.getItem('wku_lang') || 'am';
-      setLanguage(savedLang);
-
-      // Bind Theme Toggle
-      document.getElementById('btn-theme-toggle')?.addEventListener('click', toggleTheme);
-
-      // Bind Language Switcher Buttons
-      document.querySelectorAll('.lang-btn').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const lang = e.currentTarget.getAttribute('data-lang');
-          setLanguage(lang);
-        });
-      });
-
-      // Bind Bottom Navigation Tabs
-      document.querySelectorAll('.nav-tab-item').forEach(btn => {
-        btn.addEventListener('click', (e) => {
-          const tabId = e.currentTarget.getAttribute('data-tab');
-          switchTab(tabId);
-        });
-      });
-
-      // Bind Leadership Portals Gate
-      document.getElementById('btn-portals-gate')?.addEventListener('click', () => {
-        switchTab('portals');
-      });
-
-      // Initialize all views
-      await initPillar1View();
-      await initPillar2View();
-      await initPillar3View();
-      await initPillar4_6View();
-      await initPillar5View();
-      await initPillar7Portals();
-    });
-  </script>
+  <div class="toast" id="v3-toast"></div>
+  <script type="module" src="/js/v3_app.js"></script>
 </body>
 </html>

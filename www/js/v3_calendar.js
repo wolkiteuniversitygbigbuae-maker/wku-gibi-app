@@ -1,0 +1,86 @@
+
+export const ET_MONTHS = [
+  'መስከረም','ጥቅምት','ኅዳር','ታኅሣሥ','ጥር','የካቲት',
+  'መጋቢት','ሚያዝያ','ግንቦት','ሰኔ','ሐምሌ','ነሐሴ','ጳጉሜን'
+];
+export const ET_DAYS = ['ሰኞ','ማክሰኞ','ረቡዕ','ሐሙስ','ዓርብ','ቅዳሜ','እሑድ'];
+export const EVANGELISTS = ['ዘመነ ዮሐንስ','ዘመነ ማቴዎስ','ዘመነ ማርቆስ','ዘመነ ሉቃስ'];
+
+export function gregorianToEthiopian(date = new Date()) {
+  const gy = date.getFullYear(), gm = date.getMonth() + 1, gd = date.getDate();
+  const a = Math.floor((14 - gm) / 12);
+  const y = gy + 4800 - a;
+  const m = gm + 12 * a - 3;
+  const jdn = gd + Math.floor((153 * m + 2) / 5) + 365 * y + Math.floor(y / 4) - Math.floor(y / 100) + Math.floor(y / 400) - 32045;
+  const r = (jdn - 1723856) % 1461;
+  const n = (r % 365) + 365 * Math.floor(r / 1460);
+  const year = 4 * Math.floor((jdn - 1723856) / 1461) + Math.floor(r / 365) - Math.floor(r / 1460);
+  const month = Math.floor(n / 30) + 1;
+  const day = (n % 30) + 1;
+  const dayOfYear = (month - 1) * 30 + day;
+  const dow = ET_DAYS[(jdn % 7)];
+  return {
+    year, month, day, dayOfYear,
+    monthName: ET_MONTHS[month - 1] || 'መስከረም',
+    dayName: dow,
+    formatted: `${dow}፣ ${ET_MONTHS[month - 1]} ${day} ቀን ${year} ዓ.ም.`,
+    gitsaweKey: `${String(month).padStart(2, '0')}-${String(day).padStart(2, '0')}`
+  };
+}
+
+function addEtDays(month, day, offset) {
+  let total = (month - 1) * 30 + day + offset;
+  while (total > 365) total -= 365;
+  const m = Math.floor((total - 1) / 30) + 1;
+  const d = ((total - 1) % 30) + 1;
+  return `${ET_MONTHS[m - 1]} ${d}`;
+}
+
+export function calculateBahireHasab(year) {
+  const y = Math.max(1, Number(year) || gregorianToEthiopian().year);
+  const ameteAlem = y + 5500;
+  const evangelist = EVANGELISTS[ameteAlem % 4];
+  const rabit = Math.floor(ameteAlem / 4);
+  const meskerem1Idx = (ameteAlem + rabit) % 7; // 0=ሰኞ .. 6=እሑድ
+  const meskerem1Day = ET_DAYS[meskerem1Idx];
+  const wenber = ((ameteAlem % 19) + 18) % 19;
+  const abekte = (wenber * 11) % 30;
+  const metki = (wenber * 19) % 30 || 30;
+  const metkiMonth = metki > 14 ? 1 : 2;
+  const metkiDoy = (metkiMonth - 1) * 30 + metki;
+  const metkiDowIdx = (meskerem1Idx + metkiDoy - 1) % 7;
+  // Tewsak: ቅዳሜ(5)=8, እሑድ(6)=7, ሰኞ(0)=6, ማክሰኞ(1)=5, ረቡዕ(2)=4, ሐሙስ(3)=3, ዓርብ(4)=2
+  const tewsakMap = [6, 5, 4, 3, 2, 8, 7];
+  const tewsak = tewsakMap[metkiDowIdx];
+  let mebaja = metki + tewsak;
+  let neneweMonth = metkiMonth === 1 ? 5 : 6; // ጥር or የካቲት
+  if (mebaja > 30) {
+    mebaja -= 30;
+    neneweMonth += 1;
+  }
+  const neneweDay = mebaja;
+
+  return {
+    year: y,
+    ameteAlem,
+    evangelist,
+    meskerem1Day,
+    wenber,
+    abekte,
+    metki: `${ET_MONTHS[metkiMonth - 1]} ${metki} (${ET_DAYS[metkiDowIdx]})`,
+    mebajaHamer: `${ET_MONTHS[neneweMonth - 1]} ${neneweDay}`,
+    feasts: [
+      { name: 'ጾመ ነነዌ', date: addEtDays(neneweMonth, neneweDay, 0), note: 'ሰኞ' },
+      { name: 'ዓቢይ ጾም (መግቢያ)', date: addEtDays(neneweMonth, neneweDay, 14), note: 'ሰኞ' },
+      { name: 'ደብረ ዘይት', date: addEtDays(neneweMonth, neneweDay, 41), note: 'እሑድ' },
+      { name: 'ሆሣዕና', date: addEtDays(neneweMonth, neneweDay, 62), note: 'እሑድ' },
+      { name: 'ስቅለት', date: addEtDays(neneweMonth, neneweDay, 67), note: 'ዓርብ' },
+      { name: 'ትንሣኤ (ፋሲካ)', date: addEtDays(neneweMonth, neneweDay, 69), note: 'እሑድ' },
+      { name: 'ርክበ ካህናት', date: addEtDays(neneweMonth, neneweDay, 93), note: 'ረቡዕ' },
+      { name: 'ዕርገት', date: addEtDays(neneweMonth, neneweDay, 108), note: 'ሐሙስ' },
+      { name: 'ጰራቅሊጦስ', date: addEtDays(neneweMonth, neneweDay, 118), note: 'እሑድ' },
+      { name: 'ጾመ ሐዋርያት', date: addEtDays(neneweMonth, neneweDay, 119), note: 'ሰኞ' },
+      { name: 'ጾመ ድኅነት', date: addEtDays(neneweMonth, neneweDay, 121), note: 'ረቡዕ' }
+    ]
+  };
+}
