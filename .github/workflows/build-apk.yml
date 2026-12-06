@@ -50,6 +50,6 @@ jobs:
       - name: Publish to GitHub Releases
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v1.0.${{ github.run_number }}
-          name: WKU ግቢ ጉባኤ App v1.0.${{ github.run_number }}
+          tag_name: v2.0.${{ github.run_number }}
+          name: WKU ግቢ ጉባኤ 7-Pillar App v2.0.${{ github.run_number }}
           files: WKU-Gibi-Gubae-App.apk
