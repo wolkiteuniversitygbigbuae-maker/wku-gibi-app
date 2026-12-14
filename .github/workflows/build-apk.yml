@@ -39,9 +39,8 @@ jobs:
 
       - name: Generate Android App Icons & Splash
         run: |
-          npm install --no-save @capacitor/assets sharp
+          npm install --no-save sharp
           node scripts/gen_icons.cjs
-          npx capacitor-assets generate --android --iconBackgroundColor '#183B2B' --splashBackgroundColor '#183B2B'
 
       - name: Update Android versionCode & versionName
         run: node scripts/stamp_version.cjs android
