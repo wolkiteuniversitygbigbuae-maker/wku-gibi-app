@@ -1,0 +1,163 @@
+{
+  "prayersAndAnxiety": [
+    {
+      "title": "ጸሎተ ቅድመ ትምህርት (ከጥናት እና ከፈተና በፊት)",
+      "paragraphs": [
+        "አቤቱ የጥበብና የዕውቀት ሁሉ ምንጭ የሆንክ ጌታዬ ኢየሱስ ክርስቶስ ሆይ፤ በቸርነትህ ልቡናዬን አብራልኝ፣ የማስተዋልና የትጋት መንፈስን ስጠኝ።",
+        "ጭንቀትን፣ ስንፍናንና የሐሳብ መበታተንን ከእኔ አርቅልኝ። የማጠናውን ሁሉ በሚገባ እንድረዳ፣ በሰላም እንዳስታውስና ለቤተክርስቲያንህና ለሀገሬ የሚጠቅም ዕውቀት እንድቀስም ረድኤትህ አይለየኝ። አሜን።"
+      ]
+    },
+    {
+      "title": "ጸሎተ ድኅረ ትምህርት (ከጥናት እና ከፈተና በኋላ)",
+      "paragraphs": [
+        "አቤቱ አምላኬ ሆይ፤ ጤናን፣ ዕድሜንና የመማር ዕድልን ስለሰጠኸኝ አመሰግንሃለሁ። የደከምኩበትን ጥናትና ፈተና በቸርነትህ ባርክልኝ።",
+        "ውጤቴ በአንተ እጅ ነውና በትሕትና፣ በምስጋናና በታማኝነት እንድኖር እርዳኝ። ስምህ ለዘላለም የተመሰገነ ይሁን። አሜን።"
+      ]
+    },
+    {
+      "title": "የፈተና ሰሞን መንፈሳዊ እና ሳይኮሎጂ ማረጋጊያ",
+      "paragraphs": [
+        "1. «በምንም አትጨነቁ፤ ነገር ግን በነገር ሁሉ በጸሎትና በምልጃ ከምስጋና ጋር ልመናችሁን በእግዚአብሔር ዘንድ አስታውቁ» (ፊልጵ. 4፥6) — ድርሻህ በታማኝነት ማጥናት ነው፤ ውጤቱን ለእግዚአብሔር ስጥ።",
+        "2. ከፈተና ቀን በፊት ሌሊቱን ሙሉ አለመተኛት (All-nighter) የማስታወስ ችሎታን እስከ 40% ይቀንሳል፤ ቢያንስ 6–7 ሰዓት ተኛ።",
+        "3. ወደ ፈተና ክፍል ስትገባ በዝግታ 3 ጊዜ ጥልቅ ትንፋሽ ውሰድ (4 ሰከንድ ወደ ውስጥ፣ 4 ሰከንድ ያዝ፣ 6 ሰከንድ ወደ ውጭ) — ይህ የልብ ምትህን ወዲያውኑ ያረጋጋል።",
+        "4. ፈተናው እንደታደለ መጀመሪያ ቀላል የሆኑትን ጥያቄዎች ሥራ፤ ከባድ ጥያቄ ላይ ከ2 ደቂቃ በላይ አትቆም፣ ምልክት አድርገህ እለፈውና መጨረሻ ላይ ተመለስበት።"
+      ]
+    }
+  ],
+  "examVault": [
+    {
+      "id": "ev_fresh_nat",
+      "title": "Freshman Natural Science (Phys, Math, Logic, Psyc)",
+      "subtitle": "የ1ኛ ዓመት የተፈጥሮ ሳይንስ ዋና የፈተና ስልቶች",
+      "sections": [
+        {
+          "heading": "General Physics (Phys 1011) — ከፍተኛ ውጤት ማምጫ",
+          "points": [
+            "ፎርሙላ ብቻ ከመሸምደድ ይልቅ የSI Units እና የFree-Body Diagram አሳሳልን በደንብ ተለማመድ (50% የሚሆኑ የMid ጥያቄዎች በVector & Newton Laws ላይ ያተኩራሉ)።",
+            "በእያንዳንዱ ምዕራፍ መጨረሻ ያሉትን የሞጁሉን Worked Examples ሳታይ እንደገና በወረቀት ሥራቸው — አብዛኞቹ የWKU ፈተናዎች ቁጥሩን ብቻ ቀይረው ከእነሱ ይወጣሉ።",
+            "Kinematics (v = v₀ + at, Δx = v₀t + ½at²) እና Work-Energy Theorem ችግሮችን በቀን 5 ጥያቄ ተለማመድ።"
+          ]
+        },
+        {
+          "heading": "Mathematics for Natural (Math 1011)",
+          "points": [
+            "Logic/Set Theory እና Functions (Domain, Range, Inverse, One-to-One) ላይ ቀላል ነጥብ እንዳታጣ መሠረታዊ ሕጎቹን በአጭር 1 ገጽ ጠቅልለህ ያዝ።",
+            "Trigonometry identities እና Matrix operations ላይ የምልክት (+/-) ስህተት እንዳትሠራ እያንዳንዱን እርምጃ በግልጽ ጻፍ።"
+          ]
+        },
+        {
+          "heading": "Logic & General Psychology",
+          "points": [
+            "Logic ላይ Fallacies (Ad Hominem, Straw Man, Appeal to Ignorance, Slippery Slope) እና Deductive vs Inductive ልዩነቶች የግድ ፈተና ላይ ይመጣሉ።",
+            "Psychology ላይ የClassical vs Operant Conditioning እና Negative Reinforcement vs Punishment ልዩነት በምሳሌ ካወቅከው ሙሉ ነጥብ ታገኛለህ።"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_fresh_soc",
+      "title": "Freshman Social Science (Math, Logic, Geo, Anth, Psyc)",
+      "subtitle": "የ1ኛ ዓመት የማኅበራዊ ሳይንስ የፈተና ዝግጅት",
+      "sections": [
+        {
+          "heading": "Mathematics for Social Science",
+          "points": [
+            "Linear Equations, Matrices (Gauss-Jordan / Cramer Rule) እና Finance Math (Simple vs Compound Interest) ዋና የፈተና ነጥብ ማምጫዎች ናቸው።",
+            "ካልኩሌተር አጠቃቀምህን ከፈተናው በፊት ተለማመድ፤ ፎርሙላውን በትክክል ጽፈህ ካልኩሌተር ስህተት እንዳትሠራ ሁለት ጊዜ አረጋግጥ።"
+          ]
+        },
+        {
+          "heading": "Geography, Anthropology & Psychology",
+          "points": [
+            "ረዣዥም ሞጁሎችን በማንበብ ብቻ ጊዜ ከማጥፋት፣ እያንዳንዱን ንዑስ ርዕስ በ3 ቁልፍ ቃላት (Flashcards) ቀይረህ ራስህን ፈትሽ።",
+            "በኢትዮጵያ ጂኦግራፊ ላይ የአየር ንብረት ክልሎች (Bereha, Kolla, Woina Dega, Dega, Wurch) ከፍታና ዝናብ ሰንጠረዥ በ1 ገጽ አዘጋጅ።"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_cs_eng",
+      "title": "Computer Science & Engineering Core",
+      "subtitle": "ለCS፣ Software እና Engineering ተማሪዎች የጥናት መመሪያ",
+      "sections": [
+        {
+          "heading": "Programming, OOP & DSA (በተግባር እንጂ በንባብ አይታወቅም)",
+          "points": [
+            "ኮድን በዓይን ከማንበብ ይልቅ እያንዳንዱን Algorithm (Linked List, Stack, Queue, Tree, Sorting) በወረቀት Trace አድርግና በፒሲህ ጽፈህ ሩጠው።",
+            "የፈተና Trace ጥያቄዎች ላይ የLoop መጀመሪያና መጨረሻ (`i < n` vs `i <= n`) እና Pointer/Reference ለውጦችን በሰንጠረዥ ተከታተል።",
+            "OOP ላይ Encapsulation, Inheritance, Polymorphism እና Abstraction በአጭር የC++/Java ኮድ ምሳሌ አስታውስ።"
+          ]
+        },
+        {
+          "heading": "Database (ADB) & Architecture (COA)",
+          "points": [
+            "Database ላይ ER-Diagram ወደ Relational Table መቀየር፣ Normalization (1NF, 2NF, 3NF) እና SQL JOINs በእርግጠኝነት ፈተና ይወጣሉ።",
+            "COA ላይ Binary/Hex ቅየራ፣ 2s Complement እና Logic Gates ፈጣን ነጥብ የሚሰጡ ስለሆኑ አስቀድመህ ተለማመዳቸው።"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ev_health",
+      "title": "Medicine & Health Sciences",
+      "subtitle": "ለሕክምናና ጤና ሳይንስ ተማሪዎች የማስታወስ ስልት",
+      "sections": [
+        {
+          "heading": "ከፍተኛ የይዘት መጠንን በSpaced Repetition መቆጣጠር",
+          "points": [
+            "Anatomy እና Physiology ቃላትን በአንድ ሌሊት ከመሸምደድ ይልቅ በ1ኛ ቀን፣ በ3ኛ ቀን እና በ7ኛ ቀን በFlashcard መድገም የማስታወስ መጠንን በእጥፍ ይጨምራል።",
+            "እያንዳንዱን ሥርዓት (Cardiovascular, Respiratory, Nervous) በስዕል (Diagram) ሳለህ ክፍሎቹን ሳታይ ሰይም።",
+            "በቡድን (2–3 ተማሪ) ሆኖ አንዱ ሌላውን በቃል መጠየቅ (Active Recall) ከብቻ ንባብ በ3 እጥፍ የተሻለ ውጤት ያመጣል።"
+          ]
+        }
+      ]
+    }
+  ],
+  "studyGuides": [
+    {
+      "id": "sg_freshman",
+      "title": "በFreshman ሴሚስተር 3.75+ የማምጣት 5 መርሖች",
+      "subtitle": "ከ1ኛ ሳምንት ጀምሮ ውጤትህን የሚወስኑ ተግባራዊ ደንቦች",
+      "steps": [
+        "የ50% አሰስመንትን እንደ Final ቁጠረው፦ Quiz፣ Assignment እና Mid ላይ 40+/50 ካመጣህ Final ላይ ከጭንቀት ነጻ ሆነህ A ታመጣለህ።",
+        "የመጀመሪያዎቹን 3 ሳምንታት አታባክን፦ ብዙ ተማሪዎች Mid ሲደርስ ብቻ ስለሚነቁ ይጨናነቃሉ፤ በቀን 2 ሰዓት መደበኛ ጥናት ከፈተና ሰሞን 12 ሰዓት መጨነቅ ይበልጣል።",
+        "የግቢ ጉባኤ የቱቶሪያል ፕሮግራሞችን ሳታቋርጥ ተካፈል — ያለፉ ዓመታት ፈተናዎችና የመምህራን አጠያየቅ ዘይቤ እዚያ ይብራራል።",
+        "ከእያንዳንዱ Lecture በኋላ በ15 ደቂቃ ውስጥ ዋና ዋና ነጥቦቹን በራስህ ቃል በአጭሩ ጻፍ (24 ሰዓት ካለፈው 70% ይረሳል)።",
+        "በዶርም ውስጥ ትኩረት ከሚሰርቅ ጫጫታ ርቀህ ወደ ላይብረሪ ወይም ጸጥ ያለ የጥናት ቦታ በመሄድ Deep Work ቆጣሪ ተጠቀም።"
+      ]
+    },
+    {
+      "id": "sg_recall",
+      "title": "Active Recall እና Spaced Repetition (የተረጋገጠ የጥናት ዘዴ)",
+      "subtitle": "ብዙ ሳትደክም ብዙ የማስታወስ ሳይንሳዊ ዘዴ",
+      "steps": [
+        "ደጋግሞ ማንበብና በማርከር ማቅለም (Passive Reading) ዝቅተኛው የጥናት ዘዴ ነው፤ አንብበህ እንደጨረስክ መጽሐፉን ዘግተህ «አሁን ምን አነበብኩ?» ብለህ በቃልህ ወይም በወረቀት አውጣው።",
+        "የFeynman ዘዴ፦ አንድን ርዕስ በትክክል መረዳትህን የምታውቀው ለ1ኛ ዓመት ተማሪ በቀላል ቃል ማስረዳት ስትችል ብቻ ነው።",
+        "Flashcards መጠቀም፦ ከባድ ትርጉሞችንና ፎርሙላዎችን እዚህ አፕ ውስጥ Flashcard ሠርተህ በመንገድና በዕረፍት ሰዓት 5 ደቂቃ ገልብጣቸው።",
+        "Past Exam በሰዓት መለማመድ፦ ፈተና ከመድረሱ 3 ቀን በፊት ያለፉ ፈተናዎችን መልሱን ሳታይ በሰዓት ሥራና ስህተትህን ብቻ እንደገና አጥና።"
+      ]
+    },
+    {
+      "id": "sg_focus",
+      "title": "ከስልክ እና ከማኅበራዊ ሚዲያ መዘናጋት መውጫ ስልት",
+      "subtitle": "በካምፓስ ውስጥ ጊዜህንና ትኩረትህን መጠበቂያ",
+      "steps": [
+        "የጥናት ሰዓት ሲደርስ ስልክህን Airplane Mode አድርግ ወይም ከማጥኛ ጠረጴዛህ አርቀህ አስቀምጠው — ስልክ ፊት ለፊት ሲታይ ብቻ እንኳን ትኩረትን ይቀንሳል።",
+        "የ25 ወይም 50 ደቂቃ Deep Work ሕግ፦ «አሁን 25 ደቂቃ ብቻ ያለ ማቋረጥ አጠናለሁ» ብለህ ቆጣሪውን ጀምር፤ መጀመር ከባዱ ክፍል ነው።",
+        "TikTok/YouTube ከጥናት በፊት አትክፈት — አእምሮህ ቀላል ደስታ ከለመደ በኋላ ከባድ የPhysics/Math ንባብ ያሰለቸዋል፤ መዝናኛን ከጥናት በኋላ እንደ ሽልማት አድርገው።",
+        "ጠዋት እንደነቃህ የመጀመሪያውን 30 ደቂቃ ከስልክ ይልቅ ለጸሎትና ለቀኑ ዕቅድ ስጥ።"
+      ]
+    },
+    {
+      "id": "sg_dept",
+      "title": "የዲፓርትመንት ምርጫ መመሪያ (ለWKU Freshman ተማሪዎች)",
+      "subtitle": "ከFreshman በኋላ ትክክለኛውን ዘርፍ እንዴት ትመርጣለህ?",
+      "steps": [
+        "ውጤትህን ብቻ ሳይሆን ፍላጎትህንና የረዥም ጊዜ ችሎታህን መዝን — የሌሎችን ምርጫ ተከትሎ መግባት በ2ኛና 3ኛ ዓመት መሰላቸትን ያመጣል።",
+        "የምትፈልገውን ዲፓርትመንት ከ2ኛና 3ኛ ዓመት የግቢ ጉባኤ ወንድሞችና እኅቶች ጋር ተማከር፤ የኮርሶቹን ሁኔታና የሥራ ዕድል ጠይቅ።",
+        "በCGPA Target Simulator ላይ ለምትፈልገው ዲፓርትመንት የሚያስፈልገውን ዝቅተኛ CGPA አስቀድመህ አስቀምጥና በSem 1 እና Sem 2 ተከታተለው።",
+        "ምርጫህን በጸሎትና በምክር ወስን፤ የትኛውም ዘርፍ ላይ ብትገባ በታማኝነትና በትጋት የላቀ ባለሙያ መሆን ትችላለህ።"
+      ]
+    }
+  ]
+}

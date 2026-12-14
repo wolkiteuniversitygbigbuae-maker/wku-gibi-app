@@ -1,0 +1,110 @@
+[
+  {
+    "id": "eo_03",
+    "title": "ትምህርተ ሃይማኖት",
+    "language": "am",
+    "sectionsCount": 51,
+    "file": "eo_03.json",
+    "dirtyLeft": 0,
+    "topic": "ትምህርተ ሃይማኖት (ዶግማ)"
+  },
+  {
+    "id": "eo_01",
+    "title": "ምሥጢረ ሥላሴ",
+    "language": "am",
+    "sectionsCount": 35,
+    "file": "eo_01.json",
+    "dirtyLeft": 0,
+    "topic": "ትምህርተ ሃይማኖት (ዶግማ)"
+  },
+  {
+    "id": "eo_02",
+    "title": "ምሥጢረ ሥጋዌ",
+    "language": "am",
+    "sectionsCount": 60,
+    "file": "eo_02.json",
+    "dirtyLeft": 0,
+    "topic": "ትምህርተ ሃይማኖት (ዶግማ)"
+  },
+  {
+    "id": "eo_04",
+    "title": "ሰባቱ ምሥጢራተ ቤተክርስቲያን",
+    "language": "am",
+    "sectionsCount": 73,
+    "file": "eo_04.json",
+    "dirtyLeft": 0,
+    "topic": "ሥርዓትና ቀኖና ቤተክርስቲያን"
+  },
+  {
+    "id": "eo_05",
+    "title": "የ81ዱ መጽሐፍ ቅዱስ ቀኖና",
+    "language": "am",
+    "sectionsCount": 38,
+    "file": "eo_05.json",
+    "dirtyLeft": 0,
+    "topic": "ሥርዓትና ቀኖና ቤተክርስቲያን"
+  },
+  {
+    "id": "eo_06",
+    "title": "የቤተክርስቲያን ታሪክ",
+    "language": "am",
+    "sectionsCount": 54,
+    "file": "eo_06.json",
+    "dirtyLeft": 0,
+    "topic": "ታሪክና የአበው ትርጓሜ"
+  },
+  {
+    "id": "merha_tsidiq",
+    "title": "መርሐ ጽድቅ ባሕለ ሃይማኖት (ሊቀ መዘምራን ሞገስ ዕቁበ ጊዮርጊስ)",
+    "language": "am",
+    "sectionsCount": 2,
+    "file": "merha_tsidiq.json",
+    "sourceUrl": "https://github.com/geezorg/ebooks/blob/master/amharic/religious/LiqeMezmirantMogesEqubGiyorgis-MerhaTsidiqBahilHaymanot/src/LiqeMezmirantMogesEqubGiyorgis-MerhaTsidiqBahilHaymanot.docx",
+    "topic": "ትምህርተ ሃይማኖት (ዶግማ)"
+  },
+  {
+    "id": "kristiyanawi_sene_megbar",
+    "title": "ክርስቲያናዊ ሥነ ምግባር (አባ መልከጼዴቅ)",
+    "language": "am",
+    "sectionsCount": 23,
+    "file": "kristiyanawi_sene_megbar.json",
+    "sourceUrl": "https://github.com/geezorg/ebooks/blob/master/amharic/religious/KristiyanawiSeneMegbar-AbaMelketseideik/src/KristiyanawiSeneMegbar-AbaMelketseideik.docx",
+    "topic": "ክርስቲያናዊ ሥነ ምግባር"
+  },
+  {
+    "id": "sene_migbar_welde_giorgis",
+    "title": "ሥነ ምግባር (ወልደ ጊዮርጊስ ወልደ ዮሐንስ)",
+    "language": "am",
+    "sectionsCount": 2,
+    "file": "sene_migbar_welde_giorgis.json",
+    "sourceUrl": "https://github.com/geezorg/ebooks/blob/master/amharic/religious/SineMigibar-WeldeGiorgisWeldeYohannes/src/SineMigibar-WeldeGiorgisWeldeYohannes.docx",
+    "topic": "ክርስቲያናዊ ሥነ ምግባር"
+  },
+  {
+    "id": "tintawi_mesalie",
+    "title": "ጥንታዊ ምሳሌ (ሊቀ መዘምራን ሞገስ ዕቁበ ጊዮርጊስ)",
+    "language": "am",
+    "sectionsCount": 2,
+    "file": "tintawi_mesalie.json",
+    "sourceUrl": "https://github.com/geezorg/ebooks/blob/master/amharic/religious/TintawiMesalie-LiqeMezmeranMogesIqubGiorgis/src/TintawiMesalie-LiqeMezmeranMogesIqubGiorgis.docx",
+    "topic": "ክርስቲያናዊ ሥነ ምግባር"
+  },
+  {
+    "id": "fetiha_negest",
+    "title": "ፍትሐ ነገሥት ንባብና ትርጓሜው",
+    "language": "am",
+    "sectionsCount": 30,
+    "file": "fetiha_negest.json",
+    "sourceUrl": "https://github.com/geezorg/ebooks/blob/master/amharic/religious/FetihaNegestNibabnaTirguamiew/src/FetihaNegestNibabnaTirguamiew.docx",
+    "topic": "ሥርዓትና ቀኖና ቤተክርስቲያን"
+  },
+  {
+    "id": "eo_08",
+    "title": "አባ ተድሮስ ማላቲ የአበው ትርጓሜ",
+    "language": "am",
+    "sectionsCount": 14,
+    "file": "eo_08.json",
+    "dirtyLeft": 0,
+    "topic": "ታሪክና የአበው ትርጓሜ"
+  }
+]

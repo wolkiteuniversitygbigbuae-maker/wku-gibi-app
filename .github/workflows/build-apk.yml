@@ -1,4 +1,4 @@
-name: Build Android APK & Publish Web (v3.0)
+name: Build Android APK & Publish Web (v5.0)
 
 on:
   push:
@@ -23,28 +23,74 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
       - uses: android-actions/setup-android@v3
+
+      - name: Stamp Build Version into Web Assets
+        run: |
+          node -e "
+            const fs = require('fs');
+            const num = process.env.GITHUB_RUN_NUMBER || '1';
+            const p = 'www/js/v5_profile_notify.js';
+            let s = fs.readFileSync(p, 'utf8');
+            s = s.replace(/const APP_BUILD_NUM = \d+;/, 'const APP_BUILD_NUM = ' + num + ';');
+            s = s.replace(/const APP_VERSION_NAME = '[^']+';/, \"const APP_VERSION_NAME = '5.0.\" + num + \"';\");
+            fs.writeFileSync(p, s, 'utf8');
+          "
+
       - name: Install & Sync Capacitor Android
         run: |
           npm install
           npx cap add android || true
           npx cap sync android
-      - name: Build Debug APK
+
+      - name: Generate Android App Icons & Splash
+        run: |
+          npm install --no-save @capacitor/assets sharp
+          node scripts/gen_icons.cjs
+          npx capacitor-assets generate --android --iconBackgroundColor '#183B2B' --splashBackgroundColor '#183B2B'
+
+      - name: Update Android versionCode & versionName
+        run: |
+          node -e "
+            const fs = require('fs');
+            const num = process.env.GITHUB_RUN_NUMBER || '1';
+            const g = 'android/app/build.gradle';
+            let s = fs.readFileSync(g, 'utf8');
+            s = s.replace(/versionCode\s+\d+/, 'versionCode ' + num);
+            s = s.replace(/versionName\s+"[^"]+"/, 'versionName "5.0.' + num + '"');
+            fs.writeFileSync(g, s, 'utf8');
+          "
+
+      - name: Use Persistent Signing Keystore (if configured in Secrets)
+        env:
+          WKU_KEYSTORE_B64: ${{ secrets.WKU_KEYSTORE_B64 }}
+        run: |
+          if [ -n "$WKU_KEYSTORE_B64" ]; then
+            mkdir -p ~/.android
+            echo "$WKU_KEYSTORE_B64" | base64 -d > ~/.android/debug.keystore
+            echo "Persistent keystore restored for seamless updates."
+          fi
+
+      - name: Build APK
         run: |
           cd android
           chmod +x gradlew
           ./gradlew assembleDebug
+
       - name: Prepare APK Artifact
-        run: cp android/app/build/outputs/apk/debug/app-debug.apk WKU-Gibi-Gubae-App.apk
+        run: cp android/app/build/outputs/apk/debug/app-debug.apk Wolkite-Gibi-Gubae-App.apk
+
       - uses: actions/upload-artifact@v4
         with:
-          name: WKU-Gibi-Gubae-APK-v3
-          path: WKU-Gibi-Gubae-App.apk
+          name: Wolkite-Gibi-Gubae-APK-v5
+          path: Wolkite-Gibi-Gubae-App.apk
+
       - name: Publish GitHub Release
         uses: softprops/action-gh-release@v2
         with:
-          tag_name: v3.0-phase1-${{ github.run_number }}
-          name: "WKU ግቢ ጉባኤ Super-App v3.0 (Phase 1 #${{ github.run_number }})"
-          files: WKU-Gibi-Gubae-App.apk
+          tag_name: v5.0-build-${{ github.run_number }}
+          name: "ወልቂጤ ግቢ ጉባኤ v5.0 (Build #${{ github.run_number }})"
+          body: "በወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ የአባላት እንክብካቤ ክፍል የተዘጋጀ።"
+          files: Wolkite-Gibi-Gubae-App.apk
 
   publish-web:
     runs-on: ubuntu-latest

@@ -1,0 +1,1670 @@
+{
+  "programId": "wku_gg_nt_cycle_2019",
+  "title": "የወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ የመጽሐፍ ቅዱስ ጥናት እና የቤተሰብ ውይይት",
+  "defaultStartDate": "2026-12-07",
+  "syncSourceNote": "ሁሉም አባላት በአንድ የሳምንት መርሐ ግብር እንዲያጠኑ የተዘጋጀ፤ አድሚኑ በwku-beteseb-hub ሲያዘምነው ራሱ ይመሳሰላል።",
+  "orthodoxMethod": [
+    {
+      "step": 1,
+      "title": "መንፈሳዊ ዝግጅት እና ጸሎት",
+      "geezTerm": "ጸሎተ ቀዳሚት",
+      "summary": "መጽሐፍ ቅዱስ በመንፈስ ቅዱስ የተጻፈ ስለሆነ በሥጋዊ ጥበብ ብቻ አይተረጎምም። ከማንበብ በፊት ልብን ከሐሳብ መበታተን ሰብስቦ «አቤቱ የቃልህን ምሥጢር እንዳስተውል ልቡናዬን ክፈት» ብሎ በትሕትና መጸለይ።",
+      "actionPrompt": "ዛሬ ከማንበቤ በፊት የ1 ደቂቃ ዝምታና አጭር ጸሎት አድርጌያለሁ።"
+    },
+    {
+      "step": 2,
+      "title": "ነጠላ ትርጉም እና ዐውድ (ታሪካዊ ንባብ)",
+      "geezTerm": "ነጠላ ትርጉም",
+      "summary": "ምዕራፉን በእርጋታ ቢያንስ ሁለት ጊዜ ማንበብ። ማን ለማን ተናገረ? መቼና የት ተፈጸመ? ከዚህ ምዕራፍ በፊትና በኋላ ምን ተጻፈ? የሚሉትን የዐውድ ጥያቄዎች መመለስ።",
+      "actionPrompt": "በዚህ ምዕራፍ ውስጥ ዋናው ታሪክ ወይም መልእክት ምንድን ነው?"
+    },
+    {
+      "step": 3,
+      "title": "የሊቃውንት አንድምታ እና የቤተክርስቲያን ትርጓሜ",
+      "geezTerm": "ምሥጢራዊ እና ሃይማኖታዊ ትርጉም",
+      "summary": "ቅዱስ ጴጥሮስ «በመጽሐፍ ያለው ትንቢት ሁሉ የገዛ ራሱን ትርጓሜ አያደርግም» (፪ኛ ጴጥ. ፩፥፳) እንዳለው፣ ጥቅሱን በራስ ግምት ሳይሆን ከቅዱሳን አባቶችና ከቤተክርስቲያን ሊቃውንት አንድምታ ጋር ማመሳከር።",
+      "actionPrompt": "የከበደኝን ጥቅስ ከአንድምታው አንብቤያለሁ፤ ያልገባኝንም በ@WKUGG_19_Bot ለትምህርት ክፍል ጠይቄያለሁ።"
+    },
+    {
+      "step": 4,
+      "title": "ምግባራዊ ትርጉም (ራስን መመርመር)",
+      "geezTerm": "ምግባራዊ ትርጉም",
+      "summary": "ቃሉን እንደ መስታወት መጠቀም (ያዕ. ፩፥፳፫)። በዚህ ምዕራፍ ውስጥ የምታዘዘው ትእዛዝ፣ የምጠነቀቅበት ስህተት፣ የምይዘው ተስፋ እና የምመስለው አርአያ ምንድን ነው?",
+      "actionPrompt": "ከዛሬው ምዕራፍ ወደ ዕለት ተዕለት የግቢ ሕይወቴ የምወስደው 1 ተግባራዊ እርምጃ ምንድን ነው?"
+    },
+    {
+      "step": 5,
+      "title": "ተወዳጅ ጥቅስ መያዝ እና የቤተሰብ ውይይት",
+      "geezTerm": "ኅብረት እና ምስጋና",
+      "summary": "ልብን የነካውን 1 ጥቅስ በዕልባት መያዝ፣ ያልገባውን ጥያቄ ማስታወሻ ላይ ማስፈርና በሳምንቱ የንስሐ ቤተሰብ መገናኛ ቀን ከወንድሞችና እኅቶች ጋር በፍቅር መወያየት።",
+      "actionPrompt": "የወደድኩትን ጥቅስ ይዤ፣ ለሳምንቱ የቤተሰብ ውይይት 1 ነጥብ ወይም ጥያቄ አዘጋጅቻለሁ።"
+    }
+  ],
+  "weeksCount": 20,
+  "weeks": [
+    {
+      "week": 1,
+      "title": "ሳምንት 1፦ የማቴዎስ ወንጌል ምዕራፍ 1 – 6",
+      "theme": "የመንግሥተ ሰማያት ወንጌል እና ክርስቲያናዊ ሥነ ምግባር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 6
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 2,
+      "title": "ሳምንት 2፦ የማቴዎስ ወንጌል ምዕራፍ 7 – 12",
+      "theme": "የመንግሥተ ሰማያት ወንጌል እና ክርስቲያናዊ ሥነ ምግባር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 7
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 10
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 12
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 3,
+      "title": "ሳምንት 3፦ የማቴዎስ ወንጌል ምዕራፍ 13 – 18",
+      "theme": "የመንግሥተ ሰማያት ወንጌል እና ክርስቲያናዊ ሥነ ምግባር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 13
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 14
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 15
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 16
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 17
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 18
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 4,
+      "title": "ሳምንት 4፦ የማቴዎስ ወንጌል ምዕራፍ 19 – 24",
+      "theme": "የመንግሥተ ሰማያት ወንጌል እና ክርስቲያናዊ ሥነ ምግባር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 19
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 20
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 21
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 22
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 23
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 24
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 5,
+      "title": "ሳምንት 5፦ የማቴዎስ ወንጌል 25 – የማርቆስ ወንጌል 2",
+      "theme": "የመንግሥተ ሰማያት ወንጌል እና ክርስቲያናዊ ሥነ ምግባር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 25
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 26
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 27
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 55,
+          "bookTitle": "የማቴዎስ ወንጌል",
+          "chapter": 28
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 2
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 6,
+      "title": "ሳምንት 6፦ የማርቆስ ወንጌል ምዕራፍ 3 – 8",
+      "theme": "የክርስቶስ የአገልግሎት ኃይል እና ደቀ መዝሙርነት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 7
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 8
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 7,
+      "title": "ሳምንት 7፦ የማርቆስ ወንጌል ምዕራፍ 9 – 14",
+      "theme": "የክርስቶስ የአገልግሎት ኃይል እና ደቀ መዝሙርነት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 10
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 13
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 14
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 8,
+      "title": "ሳምንት 8፦ የማርቆስ ወንጌል 15 – የሉቃስ ወንጌል 4",
+      "theme": "የክርስቶስ የአገልግሎት ኃይል እና ደቀ መዝሙርነት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 15
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 56,
+          "bookTitle": "የማርቆስ ወንጌል",
+          "chapter": 16
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 4
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 9,
+      "title": "ሳምንት 9፦ የሉቃስ ወንጌል ምዕራፍ 5 – 10",
+      "theme": "የምሕረት ወንጌል፣ ጸሎት እና ሁለንተናዊ ዕድገት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 7
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 10
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 10,
+      "title": "ሳምንት 10፦ የሉቃስ ወንጌል ምዕራፍ 11 – 16",
+      "theme": "የምሕረት ወንጌል፣ ጸሎት እና ሁለንተናዊ ዕድገት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 13
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 14
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 15
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 16
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 11,
+      "title": "ሳምንት 11፦ የሉቃስ ወንጌል ምዕራፍ 17 – 22",
+      "theme": "የምሕረት ወንጌል፣ ጸሎት እና ሁለንተናዊ ዕድገት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 17
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 18
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 19
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 20
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 21
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 22
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 12,
+      "title": "ሳምንት 12፦ የሉቃስ ወንጌል 23 – የዮሐንስ ወንጌል 4",
+      "theme": "የምሕረት ወንጌል፣ ጸሎት እና ሁለንተናዊ ዕድገት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 23
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 57,
+          "bookTitle": "የሉቃስ ወንጌል",
+          "chapter": 24
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 4
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 13,
+      "title": "ሳምንት 13፦ የዮሐንስ ወንጌል ምዕራፍ 5 – 10",
+      "theme": "የክርስቶስ አምላክነት እና ምሥጢራት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 7
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 10
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 14,
+      "title": "ሳምንት 14፦ የዮሐንስ ወንጌል ምዕራፍ 11 – 16",
+      "theme": "የክርስቶስ አምላክነት እና ምሥጢራት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 13
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 14
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 15
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 16
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 15,
+      "title": "ሳምንት 15፦ የዮሐንስ ወንጌል 17 – የሐዋርያት ሥራ 1",
+      "theme": "የክርስቶስ አምላክነት እና ምሥጢራት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 17
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 18
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 19
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 20
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 58,
+          "bookTitle": "የዮሐንስ ወንጌል",
+          "chapter": 21
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 1
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 16,
+      "title": "ሳምንት 16፦ የሐዋርያት ሥራ ምዕራፍ 2 – 7",
+      "theme": "የመንፈስ ቅዱስ ሥራ እና የጥንቷ ቤተ ክርስቲያን ኅብረት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 7
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 17,
+      "title": "ሳምንት 17፦ የሐዋርያት ሥራ ምዕራፍ 8 – 13",
+      "theme": "የመንፈስ ቅዱስ ሥራ እና የጥንቷ ቤተ ክርስቲያን ኅብረት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 10
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 13
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 18,
+      "title": "ሳምንት 18፦ የሐዋርያት ሥራ ምዕራፍ 14 – 19",
+      "theme": "የመንፈስ ቅዱስ ሥራ እና የጥንቷ ቤተ ክርስቲያን ኅብረት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 14
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 15
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 16
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 17
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 18
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 19
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 19,
+      "title": "ሳምንት 19፦ የሐዋርያት ሥራ ምዕራፍ 20 – 25",
+      "theme": "የመንፈስ ቅዱስ ሥራ እና የጥንቷ ቤተ ክርስቲያን ኅብረት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 20
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 21
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 22
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 23
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 24
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 25
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 20,
+      "title": "ሳምንት 20፦ የሐዋርያት ሥራ 26 – ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ 3",
+      "theme": "የመንፈስ ቅዱስ ሥራ እና የጥንቷ ቤተ ክርስቲያን ኅብረት",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 26
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 27
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 59,
+          "bookTitle": "የሐዋርያት ሥራ",
+          "chapter": 28
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 3
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 21,
+      "title": "ሳምንት 21፦ ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ ምዕራፍ 4 – 9",
+      "theme": "በክርስቶስ የሚገኝ ጽድቅ እና ክርስቲያናዊ ፍቅር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 7
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 9
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 22,
+      "title": "ሳምንት 22፦ ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ ምዕራፍ 10 – 15",
+      "theme": "በክርስቶስ የሚገኝ ጽድቅ እና ክርስቲያናዊ ፍቅር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 10
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 13
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 14
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 15
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 23,
+      "title": "ሳምንት 23፦ ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ 16 – 1ኛ ወደ ቆሮንቶስ ሰዎች 5",
+      "theme": "በክርስቶስ የሚገኝ ጽድቅ እና ክርስቲያናዊ ፍቅር",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": "yemimaldew",
+          "bookTitle": "ስለ እኛ የሚማልደው ክርስቶስ ኢየሱስ ነው፡ የሮሜ 8፡34 ትርጓሜ",
+          "chapter": 16
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 5
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 24,
+      "title": "ሳምንት 24፦ 1ኛ ወደ ቆሮንቶስ ሰዎች ምዕራፍ 6 – 11",
+      "theme": "የቤተ ክርስቲያን አንድነት እና የአካሉ ብልቶች",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 7
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 10
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 11
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 25,
+      "title": "ሳምንት 25፦ 1ኛ ወደ ቆሮንቶስ ሰዎች 12 – የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ 1",
+      "theme": "የቤተ ክርስቲያን አንድነት እና የአካሉ ብልቶች",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 13
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 14
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 15
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 61,
+          "bookTitle": "1ኛ ወደ ቆሮንቶስ ሰዎች",
+          "chapter": 16
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 1
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 26,
+      "title": "ሳምንት 26፦ የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ ምዕራፍ 2 – 7",
+      "theme": "በመከራ መጽናት እና የአገልግሎት ትሕትና",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 6
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 7
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 27,
+      "title": "ሳምንት 27፦ የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ ምዕራፍ 8 – 13",
+      "theme": "በመከራ መጽናት እና የአገልግሎት ትሕትና",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 8
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 9
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 10
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 11
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 12
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": "amlaknaabat",
+          "bookTitle": "የኢየሱስ ክርስቶስ አምላክና አባት፡ የ2ኛ ቆሮንቶስ 1:3 ትርጓሜ",
+          "chapter": 13
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    },
+    {
+      "week": 28,
+      "title": "ሳምንት 28፦ ወደ ገላትያ ሰዎች ምዕራፍ 1 – 6",
+      "theme": "የመንፈስ ፍሬ እና የወንድማማች ሸክም መሸከም",
+      "days": [
+        {
+          "dayIndex": 1,
+          "dayName": "ሰኞ",
+          "bookId": 63,
+          "bookTitle": "ወደ ገላትያ ሰዎች",
+          "chapter": 1
+        },
+        {
+          "dayIndex": 2,
+          "dayName": "ማክሰኞ",
+          "bookId": 63,
+          "bookTitle": "ወደ ገላትያ ሰዎች",
+          "chapter": 2
+        },
+        {
+          "dayIndex": 3,
+          "dayName": "ረቡዕ",
+          "bookId": 63,
+          "bookTitle": "ወደ ገላትያ ሰዎች",
+          "chapter": 3
+        },
+        {
+          "dayIndex": 4,
+          "dayName": "ሐሙስ",
+          "bookId": 63,
+          "bookTitle": "ወደ ገላትያ ሰዎች",
+          "chapter": 4
+        },
+        {
+          "dayIndex": 5,
+          "dayName": "ዓርብ",
+          "bookId": 63,
+          "bookTitle": "ወደ ገላትያ ሰዎች",
+          "chapter": 5
+        },
+        {
+          "dayIndex": 6,
+          "dayName": "ቅዳሜ",
+          "bookId": 63,
+          "bookTitle": "ወደ ገላትያ ሰዎች",
+          "chapter": 6
+        }
+      ],
+      "familyMeeting": {
+        "dayName": "እሑድ (የቤተሰብ መገናኛ ቀን)",
+        "focus": "የሳምንቱ ክለሳ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6)",
+        "discussionQuestions": [
+          "በዚህ ሳምንት ንባብ (የዮሐንስ ወንጌል ምዕራፍ 1 – 6) ውስጥ ልባችሁን በተለየ የነካው ጥቅስ የቱ ነው? ለምን?",
+          "በንባባችሁ ላይ ከሊቃውንት አንድምታ የተማራችሁት አዲስ ምሥጢር ወይም የከበዳችሁ ጥያቄ ምንድን ነው?",
+          "ከዚህ ሳምንት ምዕራፎች በግቢ ሕይወታችንና በቤተሰባችን ኅብረት ላይ በተግባር የምንኖረው አንድ ትምህርት የቱ ነው?"
+        ]
+      }
+    }
+  ]
+}

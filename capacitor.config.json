@@ -1,1 +1,8 @@
-{"appId":"org.wkugbigubae.app","appName":"WKU ግቢ ጉባኤ","webDir":"www","server":{"androidScheme":"https"}}
+{
+  "appId": "org.wkugbigubae.app",
+  "appName": "ወልቂጤ ግቢ ጉባኤ",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}

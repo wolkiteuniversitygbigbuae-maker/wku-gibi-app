@@ -1,0 +1,395 @@
+{
+  "presets": {
+    "freshman_natural": {
+      "label": "Freshman Natural Science (Sem 1)",
+      "courses": [
+        {
+          "name": "General Physics (Phys 1011)",
+          "ects": 5,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "Mathematics for Natural (Math 1011)",
+          "ects": 5,
+          "label": "A-",
+          "grade": 3.75
+        },
+        {
+          "name": "Communicative English I (FLEn 1011)",
+          "ects": 5,
+          "label": "B+",
+          "grade": 3.5
+        },
+        {
+          "name": "Logic & Critical Thinking (LoCT 1011)",
+          "ects": 5,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "General Psychology (Psyc 1011)",
+          "ects": 5,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "Geography of Ethiopia (GeES 1011)",
+          "ects": 5,
+          "label": "B+",
+          "grade": 3.5
+        }
+      ]
+    },
+    "freshman_social": {
+      "label": "Freshman Social Science (Sem 1)",
+      "courses": [
+        {
+          "name": "Mathematics for Social (Math 1011S)",
+          "ects": 5,
+          "label": "A-",
+          "grade": 3.75
+        },
+        {
+          "name": "Communicative English I (FLEn 1011)",
+          "ects": 5,
+          "label": "B+",
+          "grade": 3.5
+        },
+        {
+          "name": "Logic & Critical Thinking (LoCT 1011)",
+          "ects": 5,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "General Psychology (Psyc 1011)",
+          "ects": 5,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "Geography of Ethiopia (GeES 1011)",
+          "ects": 5,
+          "label": "A-",
+          "grade": 3.75
+        },
+        {
+          "name": "Social Anthropology (Anth 1012)",
+          "ects": 4,
+          "label": "A",
+          "grade": 4
+        }
+      ]
+    },
+    "freshman_sem2": {
+      "label": "Freshman Common (Sem 2)",
+      "courses": [
+        {
+          "name": "Communicative English II (FLEn 1012)",
+          "ects": 5,
+          "label": "B+",
+          "grade": 3.5
+        },
+        {
+          "name": "Emerging Technologies (EmTe 1012)",
+          "ects": 5,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "Moral & Civic Education (MCiE 1012)",
+          "ects": 4,
+          "label": "A",
+          "grade": 4
+        },
+        {
+          "name": "Entrepreneurship (Mgmt 1012)",
+          "ects": 5,
+          "label": "A-",
+          "grade": 3.75
+        },
+        {
+          "name": "Global Trends (GlTr 1012)",
+          "ects": 4,
+          "label": "B+",
+          "grade": 3.5
+        },
+        {
+          "name": "Inclusiveness (SNIE 1012)",
+          "ects": 4,
+          "label": "A",
+          "grade": 4
+        }
+      ]
+    }
+  },
+  "flashcards": [
+    {
+      "id": "fc1",
+      "deck": "Logic",
+      "front": "What is the difference between a Deductive and an Inductive argument?",
+      "back": "Deductive: conclusion is claimed to follow with NECESSITY (valid/invalid, sound/unsound). Inductive: conclusion follows with PROBABILITY (strong/weak, cogent/uncogent)."
+    },
+    {
+      "id": "fc2",
+      "deck": "Logic",
+      "front": "Define a \"Sound\" argument.",
+      "back": "A deductive argument that is BOTH valid (proper form) AND has all true premises."
+    },
+    {
+      "id": "fc3",
+      "deck": "Logic",
+      "front": "What is the \"Ad Hominem\" fallacy?",
+      "back": "Attacking the person making the argument (character, motive, background) instead of addressing the argument itself."
+    },
+    {
+      "id": "fc4",
+      "deck": "Logic",
+      "front": "What is the \"Straw Man\" fallacy?",
+      "back": "Distorting, oversimplifying, or exaggerating an opponent's position to make it easier to attack."
+    },
+    {
+      "id": "fc5",
+      "deck": "Logic",
+      "front": "What is \"Modus Ponens\" (Affirming the Antecedent)?",
+      "back": "Valid deductive form: If P then Q; P is true; therefore Q is true."
+    },
+    {
+      "id": "fc6",
+      "deck": "Psychology",
+      "front": "What are the 4 main goals of Psychology?",
+      "back": "1. Description (what is happening), 2. Explanation (why), 3. Prediction (when it will happen again), 4. Control/Modification (how to change behavior)."
+    },
+    {
+      "id": "fc7",
+      "deck": "Psychology",
+      "front": "Classical Conditioning vs Operant Conditioning?",
+      "back": "Classical (Pavlov): learning by associating two stimuli (involuntary response). Operant (Skinner): learning through consequences — reinforcement and punishment (voluntary behavior)."
+    },
+    {
+      "id": "fc8",
+      "deck": "Psychology",
+      "front": "Negative Reinforcement vs Punishment?",
+      "back": "Negative Reinforcement INCREASES behavior by removing an unpleasant stimulus. Punishment DECREASES behavior."
+    },
+    {
+      "id": "fc9",
+      "deck": "Psychology",
+      "front": "What are the 3 stages of Memory (Atkinson-Shiffrin model)?",
+      "back": "1. Sensory Memory (fraction of a sec), 2. Short-Term / Working Memory (~15-30 sec, 7±2 items), 3. Long-Term Memory (unlimited capacity)."
+    },
+    {
+      "id": "fc10",
+      "deck": "Psychology",
+      "front": "What is Maslow's Hierarchy of Needs (bottom to top)?",
+      "back": "Physiological -> Safety -> Love & Belonging -> Esteem -> Self-Actualization."
+    },
+    {
+      "id": "fc11",
+      "deck": "Physics & Math",
+      "front": "Newton's Second Law & SI Unit of Force?",
+      "back": "F = m * a (Net Force equals mass times acceleration). SI Unit: Newton (1 N = 1 kg·m/s²)."
+    },
+    {
+      "id": "fc12",
+      "deck": "Physics & Math",
+      "front": "State the Work-Energy Theorem.",
+      "back": "The net work done on an object equals its change in kinetic energy: W_net = ΔKE = ½mv_f² - ½mv_i²."
+    },
+    {
+      "id": "fc13",
+      "deck": "Physics & Math",
+      "front": "Derivative power rule and product rule?",
+      "back": "Power rule: d/dx(x^n) = n·x^(n-1). Product rule: (fg)' = f'g + fg'."
+    },
+    {
+      "id": "fc14",
+      "deck": "Physics & Math",
+      "front": "What is a one-to-one (injective) function?",
+      "back": "A function where every distinct input produces a distinct output: if f(x1) = f(x2), then x1 = x2 (passes Horizontal Line Test)."
+    },
+    {
+      "id": "fc15",
+      "deck": "Emerging Tech",
+      "front": "What is the difference between AI, Machine Learning, and Deep Learning?",
+      "back": "AI is the broad field of smart machines; ML is a subset where systems learn from data; Deep Learning is a subset of ML using multi-layer neural networks."
+    },
+    {
+      "id": "fc16",
+      "deck": "Emerging Tech",
+      "front": "What are the 3 main Cloud Computing service models (IaaS, PaaS, SaaS)?",
+      "back": "IaaS: Infrastructure (VMs, storage). PaaS: Platform (runtime & tools for developers). SaaS: Software (ready apps like Gmail/Docs)."
+    },
+    {
+      "id": "fc17",
+      "deck": "Emerging Tech",
+      "front": "What is IoT (Internet of Things)?",
+      "back": "A network of physical objects embedded with sensors, software, and connectivity to collect and exchange data over the internet."
+    },
+    {
+      "id": "fc18",
+      "deck": "English",
+      "front": "Skimming vs Scanning in academic reading?",
+      "back": "Skimming: reading quickly to get the general/main idea. Scanning: looking rapidly for a specific fact, date, name, or number."
+    },
+    {
+      "id": "fc19",
+      "deck": "English",
+      "front": "What are the 3 core parts of an academic paragraph?",
+      "back": "1. Topic Sentence (main idea), 2. Supporting Sentences (evidence, examples, explanation), 3. Concluding Sentence (summary/transition)."
+    },
+    {
+      "id": "fc20",
+      "deck": "English",
+      "front": "Active Voice vs Passive Voice?",
+      "back": "Active: Subject performs the action (\"The student solved the problem\"). Passive: Subject receives the action (\"The problem was solved by the student\")."
+    }
+  ],
+  "quizzes": [
+    {
+      "category": "Logic",
+      "question": "A deductive argument that is valid AND has all true premises is called:",
+      "options": [
+        "Cogent",
+        "Sound",
+        "Strong",
+        "Inductive"
+      ],
+      "answerIdx": 1,
+      "explanation": "Soundness applies only to deductive arguments: Valid + All True Premises = Sound."
+    },
+    {
+      "category": "Logic",
+      "question": "«You cannot trust his economic plan because he was once late to class» commits which fallacy?",
+      "options": [
+        "Straw Man",
+        "Red Herring",
+        "Ad Hominem",
+        "Slippery Slope"
+      ],
+      "answerIdx": 2,
+      "explanation": "Ad Hominem attacks the person rather than refuting the claim itself."
+    },
+    {
+      "category": "Logic",
+      "question": "Which terms are used to evaluate INDUCTIVE arguments?",
+      "options": [
+        "Valid / Invalid / Sound",
+        "Strong / Weak / Cogent",
+        "True / False / Sound",
+        "Deductive / Formal"
+      ],
+      "answerIdx": 1,
+      "explanation": "Inductive arguments are never valid/invalid; they are strong or weak, and cogent or uncogent."
+    },
+    {
+      "category": "Psychology",
+      "question": "In operant conditioning, taking away an annoying alarm sound when you fasten your seatbelt is:",
+      "options": [
+        "Positive Punishment",
+        "Negative Punishment",
+        "Negative Reinforcement",
+        "Classical Conditioning"
+      ],
+      "answerIdx": 2,
+      "explanation": "Removing an unpleasant stimulus to INCREASE a desired behavior is Negative Reinforcement."
+    },
+    {
+      "category": "Psychology",
+      "question": "Short-term memory holds approximately how many chunks of information without rehearsal?",
+      "options": [
+        "2 ± 1 items",
+        "7 ± 2 items",
+        "20 ± 5 items",
+        "Unlimited items"
+      ],
+      "answerIdx": 1,
+      "explanation": "George Miller famously identified STM capacity as roughly 7 ± 2 chunks."
+    },
+    {
+      "category": "Physics",
+      "question": "If a net force of 20 N acts on a 4 kg object initially at rest, what is its acceleration?",
+      "options": [
+        "0.2 m/s²",
+        "5 m/s²",
+        "16 m/s²",
+        "80 m/s²"
+      ],
+      "answerIdx": 1,
+      "explanation": "From Newton's 2nd Law: a = F / m = 20 / 4 = 5 m/s²."
+    },
+    {
+      "category": "Physics",
+      "question": "An object moves in a circle at constant speed. Its velocity is:",
+      "options": [
+        "Constant",
+        "Zero",
+        "Changing because direction changes",
+        "Always increasing in magnitude"
+      ],
+      "answerIdx": 2,
+      "explanation": "Velocity is a vector; changing direction means velocity is changing (centripetal acceleration)."
+    },
+    {
+      "category": "Math",
+      "question": "What is the derivative of f(x) = 3x⁴ - 5x + 7?",
+      "options": [
+        "12x³ - 5",
+        "12x⁴ - 5",
+        "3x³ - 5",
+        "12x³ + 7"
+      ],
+      "answerIdx": 0,
+      "explanation": "Applying power rule term by term: 4*3x³ - 5 + 0 = 12x³ - 5."
+    },
+    {
+      "category": "Math",
+      "question": "If log₂(x) = 5, what is the value of x?",
+      "options": [
+        "10",
+        "25",
+        "32",
+        "64"
+      ],
+      "answerIdx": 2,
+      "explanation": "log₂(x) = 5 means 2⁵ = 32."
+    },
+    {
+      "category": "Emerging Tech",
+      "question": "Which cloud model provides ready-to-use applications directly over the web (e.g., Google Docs)?",
+      "options": [
+        "IaaS",
+        "PaaS",
+        "SaaS",
+        "BIOS"
+      ],
+      "answerIdx": 2,
+      "explanation": "SaaS (Software as a Service) delivers complete software over the internet."
+    },
+    {
+      "category": "Emerging Tech",
+      "question": "Which technology uses distributed, immutable ledgers across multiple nodes?",
+      "options": [
+        "Augmented Reality",
+        "Blockchain",
+        "Virtual Machine",
+        "Bluetooth"
+      ],
+      "answerIdx": 1,
+      "explanation": "Blockchain stores transactions in linked cryptographic blocks across a distributed network."
+    },
+    {
+      "category": "English",
+      "question": "Reading a textbook chapter rapidly ONLY to locate a specific date or definition is called:",
+      "options": [
+        "Skimming",
+        "Scanning",
+        "Summarizing",
+        "Paraphrasing"
+      ],
+      "answerIdx": 1,
+      "explanation": "Scanning searches for specific pieces of information; skimming looks for the overall gist."
+    }
+  ]
+}

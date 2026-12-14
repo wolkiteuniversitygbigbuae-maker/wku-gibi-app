@@ -1,145 +1,103 @@
 <!DOCTYPE html>
-<html lang="am" data-theme="light">
+<html lang="am" data-theme="parchment" data-font="noto">
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
-  <title>ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ — v3.0</title>
-  <link rel="stylesheet" href="/css/v3.css">
+  <title>ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ</title>
+  <link rel="stylesheet" href="css/v5.css">
+  <link rel="icon" type="image/jpeg" href="img/wku-logo.jpg" />
 </head>
 <body>
-  <header class="topbar">
-    <div class="brand">
-      <div class="brand-crest">☧</div>
-      <div class="brand-text">
-        <div class="brand-title">ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ</div>
-        <div class="brand-sub">WKU GIBI GUBAE • SUPER-APP v3.0</div>
-      </div>
-    </div>
-    <div class="top-actions">
-      <button class="icon-btn" id="btn-font-dn" title="ፊደል ቀንስ">A-</button>
-      <button class="icon-btn" id="btn-font-up" title="ፊደል ጨምር">A+</button>
-      <button class="icon-btn" id="btn-theme" title="ገጽታ ቀይር">🌙</button>
-    </div>
-  </header>
-
-  <main class="app-main">
-    <!-- TAB 1: DAILY -->
-    <section id="view-daily" class="tab-view active">
-      <div class="hero-card">
-        <div class="hero-kicker">☧ የዛሬው የኢትዮጵያ ቀን</div>
-        <h1 class="hero-date" id="daily-date-label">በመጫን ላይ...</h1>
-        <p class="hero-sub" id="daily-year-sub"></p>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title">📅 ቀን ቀይር (ስንክሳርና ግጻዌ)</h2>
-          <span class="badge">366 ቀናት</span>
+  <div class="app-shell">
+    <aside class="sidebar">
+      <div>
+        <div class="side-brand">
+          <div class="brand-seal" id="side-seal"></div>
+          <div class="brand-text">
+            <div class="brand-title">WKU ግቢ ጉባኤ</div>
+            <div class="brand-sub">ኢትዮጵያ ኦርቶዶክስ ተዋሕዶ</div>
+          </div>
         </div>
-        <div class="row">
-          <select class="select" id="daily-month-sel" style="flex:1"></select>
-          <select class="select" id="daily-day-sel" style="width:90px"></select>
+        <nav class="side-nav">
+          <button class="side-btn active" data-tab="daily"><span class="nav-ic"></span><span>ዕለታዊ</span></button>
+          <button class="side-btn" data-tab="bible"><span class="nav-ic"></span><span>መጽሐፍ ቅዱስ</span></button>
+          <button class="side-btn" data-tab="prayers"><span class="nav-ic"></span><span>የጸሎት ቤት</span></button>
+          <button class="side-btn" data-tab="academic"><span class="nav-ic"></span><span>አካዳሚክ</span></button>
+          <button class="side-btn" data-tab="library"><span class="nav-ic"></span><span>ቤተ መጻሕፍት</span></button>
+          <button class="side-btn" data-tab="hub"><span class="nav-ic"></span><span>ኅብረት</span></button>
+        </nav>
+      </div>
+      <div class="side-foot">
+        <button class="btn btn-primary" id="side-ai" style="width:100%;margin-bottom:8px"></button><button class="btn" id="side-gsearch" style="width:100%;margin-bottom:8px"></button><button class="btn" id="side-appearance" style="width:100%"></button>
+      </div>
+    </aside>
+
+    <header class="topbar">
+      <div class="brand">
+        <div class="brand-seal" id="brand-seal"></div>
+        <div class="brand-text">
+          <div class="brand-title">ወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ</div>
+          <div class="brand-sub">የኢትዮጵያ ኦርቶዶክስ ተዋሕዶ ቤተክርስቲያን</div>
         </div>
       </div>
+      <div class="row" style="gap:6px"><button class="icon-btn" id="btn-ai" title="የጥናት ረዳት (AI)"></button><button class="icon-btn" id="btn-gsearch" title="ዓለም-አቀፍ ፍለጋ"></button><button class="icon-btn" id="btn-appearance" title="ገጽታ"></button></div>
+    </header>
 
-      <div class="card">
-        <div class="card-head"><h2 class="card-title">📖 የዕለቱ ስንክሳር</h2><span class="badge">Offline</span></div>
-        <div id="daily-synaxarium"></div>
+    <main class="app-main">
+      <div class="main-inner">
+        <section id="view-daily" class="tab-view active"></section>
+        <section id="view-bible" class="tab-view"></section>
+        <section id="view-prayers" class="tab-view"></section>
+        <section id="view-academic" class="tab-view"></section>
+        <section id="view-library" class="tab-view"></section>
+        <section id="view-hub" class="tab-view"></section>
       </div>
-
-      <div class="card">
-        <div class="card-head"><h2 class="card-title">📜 የዕለቱ ግጻዌ</h2><span class="badge">13 ወራት</span></div>
-        <div id="daily-gitsawe"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head">
-          <h2 class="card-title">🌿 ዕለታዊ መንፈሳዊ ክትትል</h2>
-          <span class="badge" id="habits-pct">0/5</span>
-        </div>
-        <div class="prog-track" style="margin-bottom:10px"><div class="prog-fill" id="habits-bar" style="width:0%"></div></div>
-        <div id="habits-list"></div>
-      </div>
-
-      <div class="card">
-        <div class="card-head"><h2 class="card-title">🧮 ባሕረ ሐሳብ (በዓላትና አጽዋማት)</h2><span class="badge">ትክክለኛ ቀመር</span></div>
-        <div class="row">
-          <input class="input" id="bh-year-input" type="number" placeholder="ዓመተ ምሕረት (ለምሳሌ 2019)" style="flex:1">
-          <button class="btn btn-primary" id="bh-calc-btn">አስላ</button>
-        </div>
-        <div id="bh-output"></div>
-      </div>
-    </section>
-
-    <!-- TAB 2: BIBLE STUDY ENGINE -->
-    <section id="view-bible" class="tab-view">
-      <div class="subtabs">
-        <button class="pill-btn active" data-bsub="read">📖 ንባብና ጥናት</button>
-        <button class="pill-btn" data-bsub="tracks">🧭 የጥናት ጉዞዎች</button>
-        <button class="pill-btn" data-bsub="search">🔍 ሙሉ ፍለጋ</button>
-        <button class="pill-btn" data-bsub="notes">📝 ማስታወሻዎቼ</button>
-      </div>
-      <div id="bible-body"></div>
-    </section>
-
-    <!-- TAB 3: LIBRARY & PRAYERS -->
-    <section id="view-library" class="tab-view">
-      <div class="subtabs">
-        <button class="pill-btn active" data-lsub="et_books">🇪🇹 የኢትዮጵያ መጻሕፍት</button>
-        <button class="pill-btn" data-lsub="prayers">🙏 የጸሎት ቤት</button>
-        <button class="pill-btn" data-lsub="amde">📚 ዓምደ ሃይማኖት</button>
-        <button class="pill-btn" data-lsub="qna">🛡️ ጋሻና ሰይፍ</button>
-        <button class="pill-btn" data-lsub="shenouda">📕 አቡነ ሺኖዳ</button>
-      </div>
-      <div id="library-body"></div>
-    </section>
-
-    <!-- TAB 4: ORTHO-PSYCHOLOGY & CAMPUS -->
-    <section id="view-soul" class="tab-view">
-      <div class="subtabs">
-        <button class="pill-btn active" data-ssub="aid">💚 የነፍስ እርዳታ</button>
-        <button class="pill-btn" data-ssub="lessons">🧠 ኦርቶ-ሳይኮሎጂ</button>
-        <button class="pill-btn" data-ssub="campus">🎓 WKU ካምፓስ</button>
-        <button class="pill-btn" data-ssub="bot">🤖 Offline ቦት</button>
-      </div>
-      <div id="soul-body"></div>
-    </section>
-
-    <!-- TAB 5: FELLOWSHIP & HUB -->
-    <section id="view-hub" class="tab-view">
-      <div id="hub-body"></div>
-    </section>
-  </main>
-
-  <!-- Fullscreen Clean Reader Overlay -->
-  <div class="overlay" id="reader-overlay">
-    <div class="overlay-head">
-      <button class="btn btn-sm" id="reader-close">◀ ተመለስ</button>
-      <div style="flex:1;min-width:0">
-        <div id="reader-title" style="font-weight:800;font-size:14px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis"></div>
-        <div id="reader-sub" style="font-size:11px;color:var(--gold)"></div>
-      </div>
-    </div>
-    <div class="overlay-body" id="reader-body"></div>
+    </main>
   </div>
 
-  <!-- Bottom Study Sheet -->
+  <!-- Sub-Page Stack (Scrollbar at Screen Edge + Centered Inner Content & Bars) -->
+  <div class="subpage" id="subpage">
+    <div class="subpage-head">
+      <div class="bar-inner">
+        <button class="icon-btn" id="sp-back"></button>
+        <div style="flex:1;min-width:0">
+          <div class="subpage-title" id="sp-title"></div>
+          <div class="subpage-sub" id="sp-sub"></div>
+        </div>
+        <div id="sp-right"></div>
+      </div>
+    </div>
+    <div class="read-progress"><div class="read-progress-fill" id="sp-progress"></div></div>
+    <div class="subpage-toolbar" id="sp-toolbar"><div class="bar-inner" id="sp-toolbar-inner"></div></div>
+    <div class="subpage-body" id="sp-body"><div class="subpage-inner" id="sp-inner"></div></div>
+    <div class="subpage-footer" id="sp-footer"><div class="bar-inner" id="sp-footer-inner"></div></div>
+  </div>
+
+  <!-- Sticky-Header Bottom Sheet -->
   <div class="sheet-backdrop" id="sheet-backdrop">
-    <div class="sheet" id="sheet-content"></div>
+    <div class="sheet">
+      <div class="sheet-handle"></div>
+      <div class="sheet-head">
+        <h3 class="sheet-title" id="sheet-title"></h3>
+        <button class="icon-btn" id="sheet-close"></button>
+      </div>
+      <div class="sheet-body" id="sheet-body"></div>
+    </div>
   </div>
 
-  <!-- Floating Bottom Nav -->
+  <div class="bottom-fade"></div>
   <div class="bottom-nav-wrap">
     <nav class="bottom-nav">
-      <button class="nav-btn active" data-tab="daily"><span class="nav-ic">☀️</span><span class="nav-lb">ዕለታዊ</span></button>
-      <button class="nav-btn" data-tab="bible"><span class="nav-ic">📖</span><span class="nav-lb">መጽሐፍ ቅዱስ</span></button>
-      <button class="nav-btn" data-tab="library"><span class="nav-ic">📚</span><span class="nav-lb">መጻሕፍት</span></button>
-      <button class="nav-btn" data-tab="soul"><span class="nav-ic">💚</span><span class="nav-lb">ሥነ-ልቦና</span></button>
-      <button class="nav-btn" data-tab="hub"><span class="nav-ic">⛪</span><span class="nav-lb">ኅብረት</span></button>
+      <button class="nav-btn active" data-tab="daily"><span class="nav-ic"></span><span class="nav-lb">ዕለታዊ</span></button>
+      <button class="nav-btn" data-tab="bible"><span class="nav-ic"></span><span class="nav-lb">መጽሐፍ ቅዱስ</span></button>
+      <button class="nav-btn" data-tab="academic"><span class="nav-ic"></span><span class="nav-lb">አካዳሚክ</span></button>
+      <button class="nav-btn" data-tab="library"><span class="nav-ic"></span><span class="nav-lb">መጻሕፍት</span></button>
+      <button class="nav-btn" data-tab="hub"><span class="nav-ic"></span><span class="nav-lb">ኅብረት</span></button>
     </nav>
   </div>
 
-  <div class="toast" id="v3-toast"></div>
-  <script type="module" src="/js/v3_app.js"></script>
+  <div class="toast" id="v5-toast"></div>
+  <script type="module" src="js/v5_app.js"></script>
+  <script src="js/v5_profile_notify.js"></script>
 </body>
 </html>

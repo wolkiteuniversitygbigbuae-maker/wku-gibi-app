@@ -1,0 +1,93 @@
+[
+  {
+    "bookId": 55,
+    "title": "የማቴዎስ ወንጌል",
+    "chaptersCovered": 28,
+    "versesCovered": 1070,
+    "file": "book_55.json"
+  },
+  {
+    "bookId": 56,
+    "title": "የማርቆስ ወንጌል",
+    "chaptersCovered": 16,
+    "versesCovered": 677,
+    "file": "book_56.json"
+  },
+  {
+    "bookId": 57,
+    "title": "የሉቃስ ወንጌል",
+    "chaptersCovered": 24,
+    "versesCovered": 1145,
+    "file": "book_57.json"
+  },
+  {
+    "bookId": 58,
+    "title": "የዮሐንስ ወንጌል",
+    "chaptersCovered": 21,
+    "versesCovered": 871,
+    "file": "book_58.json"
+  },
+  {
+    "bookId": 59,
+    "title": "የሐዋርያት ሥራ",
+    "chaptersCovered": 28,
+    "versesCovered": 1004,
+    "file": "book_59.json"
+  },
+  {
+    "bookId": 74,
+    "title": "1ኛ የጴጥሮስ መልእክት",
+    "chaptersCovered": 5,
+    "versesCovered": 105,
+    "file": "book_74.json"
+  },
+  {
+    "bookId": 75,
+    "title": "2ኛ የጴጥሮስ መልእክት",
+    "chaptersCovered": 3,
+    "versesCovered": 60,
+    "file": "book_75.json"
+  },
+  {
+    "bookId": 76,
+    "title": "1ኛ የዮሐንስ መልእክት",
+    "chaptersCovered": 5,
+    "versesCovered": 104,
+    "file": "book_76.json"
+  },
+  {
+    "bookId": 77,
+    "title": "2ኛ የዮሐንስ መልእክት",
+    "chaptersCovered": 1,
+    "versesCovered": 13,
+    "file": "book_77.json"
+  },
+  {
+    "bookId": 78,
+    "title": "3ኛ የዮሐንስ መልእክት",
+    "chaptersCovered": 1,
+    "versesCovered": 15,
+    "file": "book_78.json"
+  },
+  {
+    "bookId": 79,
+    "title": "የያዕቆብ መልእክት",
+    "chaptersCovered": 5,
+    "versesCovered": 108,
+    "file": "book_79.json"
+  },
+  {
+    "bookId": 80,
+    "title": "የይሁዳ መልእክት",
+    "chaptersCovered": 1,
+    "versesCovered": 25,
+    "file": "book_80.json"
+  },
+  {
+    "bookId": 81,
+    "title": "የዮሐንስ ራዕይ",
+    "chaptersCovered": 22,
+    "versesCovered": 406,
+    "file": "book_81.json"
+  }
+]

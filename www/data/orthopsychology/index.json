@@ -1,0 +1,130 @@
+[
+  {
+    "id": "op_0001",
+    "title": "ራስን የመግዛት ጥበብ",
+    "topic": "ሱስና ራስን መግዛት",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 19,
+    "file": "op_0001.json"
+  },
+  {
+    "id": "op_0003",
+    "title": "ተጠያቂው ማነው?",
+    "topic": "ሱስና ራስን መግዛት",
+    "author": "ዲያቆን ተስፋዬ ቻይ ሐምሌ ፳፬፤፳፻፲፯ ዓመተ ምሕረት",
+    "paragraphsCount": 14,
+    "file": "op_0003.json"
+  },
+  {
+    "id": "op_0036",
+    "title": "‹‹በራስህ አስተያየት ጠቢብ አትሁን›› (ምሳ. ፫፥፯)",
+    "topic": "ሱስና ራስን መግዛት",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 13,
+    "file": "op_0036.json"
+  },
+  {
+    "id": "op_0009",
+    "title": "ንስሐን በአስተርጓሚ",
+    "topic": "ንስሐ",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 11,
+    "file": "op_0009.json"
+  },
+  {
+    "id": "op_0010",
+    "title": "የነነዌ ሰዎች የንስሐ ምስክሮች",
+    "topic": "ንስሐ",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 36,
+    "file": "op_0010.json"
+  },
+  {
+    "id": "op_0006",
+    "title": "‹‹እግዚአብሔር ይቅርታን ይረሳልን? በቁጣውስ ምሕረቱን ዘጋውን?›› (መዝ. ፸፮፥፱)",
+    "topic": "ንስሐ",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 9,
+    "file": "op_0006.json"
+  },
+  {
+    "id": "op_0007",
+    "title": "መመለስ /ክፍል አንድ/",
+    "topic": "ንስሐ",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 63,
+    "file": "op_0007.json"
+  },
+  {
+    "id": "op_0008",
+    "title": "ቁጣና መዘዙ",
+    "topic": "ንስሐ",
+    "author": "ዲያቆን ዮሴፍ በቀለ",
+    "paragraphsCount": 16,
+    "file": "op_0008.json"
+  },
+  {
+    "id": "op_0011",
+    "title": "ይቅርታ",
+    "topic": "ንስሐ",
+    "author": "ዲያቆን ተስፋዬ ቻይ",
+    "paragraphsCount": 23,
+    "file": "op_0011.json"
+  },
+  {
+    "id": "op_0012",
+    "title": "“ሃይማኖትና ሀገር ወጣት ሲረከበው ነው ሀገርነቱም፣ እምነቱም ሊቀጥል የሚችለው”",
+    "topic": "የግቢ ሕይወት",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 53,
+    "file": "op_0012.json"
+  },
+  {
+    "id": "op_0015",
+    "title": "ወጣትነትና ፈተናዎቹ",
+    "topic": "የግቢ ሕይወት",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 15,
+    "file": "op_0015.json"
+  },
+  {
+    "id": "op_0030",
+    "title": "‹‹ለነገ አትጨነቁ፤ ነገ ለራስዋ ታስባለችና›› (ማቴ.፮፥፴፬)",
+    "topic": "ጭንቀት",
+    "author": "ዲያቆን ያሬድ ጋሻው",
+    "paragraphsCount": 8,
+    "file": "op_0030.json"
+  },
+  {
+    "id": "op_0031",
+    "title": "‹‹አትጨነቁ…›› (ማቴ.፮፥፴፬)",
+    "topic": "ጭንቀት",
+    "author": "ዲያቆን ተስፋዬ ቻይ",
+    "paragraphsCount": 11,
+    "file": "op_0031.json"
+  },
+  {
+    "id": "op_0032",
+    "title": "“በምንም አትጨነቁ” (ፊል.፬፥፮)",
+    "topic": "ጭንቀት",
+    "author": "ማኅበረ ቅዱሳን",
+    "paragraphsCount": 15,
+    "file": "op_0032.json"
+  },
+  {
+    "id": "op_0034",
+    "title": "ተስፋ መቁረጥ የኅሊና ሞት!",
+    "topic": "ጭንቀት",
+    "author": "ዲያቆን ተስፋዬ ቻይ",
+    "paragraphsCount": 18,
+    "file": "op_0034.json"
+  },
+  {
+    "id": "op_0033",
+    "title": "«ዕረፍተ ኅሊና»",
+    "topic": "ጭንቀት",
+    "author": "ዲያቆን ዮሴፍ በቀለ",
+    "paragraphsCount": 10,
+    "file": "op_0033.json"
+  }
+]
