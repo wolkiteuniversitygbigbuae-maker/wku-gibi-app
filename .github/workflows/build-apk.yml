@@ -49,12 +49,16 @@ jobs:
         env:
           WKU_KEYSTORE_B64: ${{ secrets.WKU_KEYSTORE_B64 }}
         run: |
-          if [ -n "$WKU_KEYSTORE_B64" ]; then
+          CLEAN_B64=$(printf "%s" "$WKU_KEYSTORE_B64" | tr -d '[:space:]')
+          if [ -n "$CLEAN_B64" ]; then
             mkdir -p ~/.android
-            echo "$WKU_KEYSTORE_B64" | base64 -d > ~/.android/debug.keystore
-            echo "Persistent keystore restored for seamless updates."
+            if printf "%s" "$CLEAN_B64" | base64 -d > ~/.android/debug.keystore 2>/dev/null && [ -s ~/.android/debug.keystore ]; then
+              echo "Persistent keystore restored for seamless updates."
+            else
+              echo "Warning: WKU_KEYSTORE_B64 decode skipped; using default debug keystore."
+              rm -f ~/.android/debug.keystore
+            fi
           fi
-
       - name: Build APK
         run: |
           cd android
