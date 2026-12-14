@@ -1,4 +1,4 @@
-name: Build Android APK & Publish Web (v5.0)
+name: Build Android APK (v5.0)
 
 on:
   push:
@@ -7,34 +7,29 @@ on:
 
 permissions:
   contents: write
-  pages: write
-  id-token: write
 
 jobs:
   build-apk:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+
       - uses: actions/setup-node@v4
         with:
           node-version: '20'
+
       - uses: actions/setup-java@v4
         with:
           distribution: 'temurin'
           java-version: '17'
-      - uses: android-actions/setup-android@v3
+
+      - name: Accept Android SDK Licenses
+        run: |
+          echo "ANDROID_HOME=$ANDROID_HOME"
+          yes | "$ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager" --licenses > /dev/null 2>&1 || true
 
       - name: Stamp Build Version into Web Assets
-        run: |
-          node -e "
-            const fs = require('fs');
-            const num = process.env.GITHUB_RUN_NUMBER || '1';
-            const p = 'www/js/v5_profile_notify.js';
-            let s = fs.readFileSync(p, 'utf8');
-            s = s.replace(/const APP_BUILD_NUM = \d+;/, 'const APP_BUILD_NUM = ' + num + ';');
-            s = s.replace(/const APP_VERSION_NAME = '[^']+';/, \"const APP_VERSION_NAME = '5.0.\" + num + \"';\");
-            fs.writeFileSync(p, s, 'utf8');
-          "
+        run: node scripts/stamp_version.cjs web
 
       - name: Install & Sync Capacitor Android
         run: |
@@ -49,16 +44,7 @@ jobs:
           npx capacitor-assets generate --android --iconBackgroundColor '#183B2B' --splashBackgroundColor '#183B2B'
 
       - name: Update Android versionCode & versionName
-        run: |
-          node -e "
-            const fs = require('fs');
-            const num = process.env.GITHUB_RUN_NUMBER || '1';
-            const g = 'android/app/build.gradle';
-            let s = fs.readFileSync(g, 'utf8');
-            s = s.replace(/versionCode\s+\d+/, 'versionCode ' + num);
-            s = s.replace(/versionName\s+"[^"]+"/, 'versionName "5.0.' + num + '"');
-            fs.writeFileSync(g, s, 'utf8');
-          "
+        run: node scripts/stamp_version.cjs android
 
       - name: Use Persistent Signing Keystore (if configured in Secrets)
         env:
@@ -91,18 +77,3 @@ jobs:
           name: "ወልቂጤ ግቢ ጉባኤ v5.0 (Build #${{ github.run_number }})"
           body: "በወልቂጤ ዩኒቨርሲቲ ግቢ ጉባኤ የአባላት እንክብካቤ ክፍል የተዘጋጀ።"
           files: Wolkite-Gibi-Gubae-App.apk
-
-  publish-web:
-    runs-on: ubuntu-latest
-    continue-on-error: true
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/configure-pages@v5
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: './www'
-      - id: deployment
-        uses: actions/deploy-pages@v4
